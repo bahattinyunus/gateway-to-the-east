@@ -115,3 +115,7 @@ Doğu, güneşin doğduğu yer olduğu kadar, hikmetin de kaynağıdır. **Gatew
 <p align="center">
   <i>"Işık Doğu'dan yükselir; ancak onu görecek bir göz, anlayacak bir gönül gerekir."</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
